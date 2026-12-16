@@ -1,6 +1,6 @@
 # Klasifikasi Kesediaan Gen Z Bekerja di Perusahaan dengan Misi Tidak Jelas (KNN)
 
-Final proyek MK Sistem Pendukung Keputusan - UAS Praktikum. KNN ditulis sendiri (native), K = 3.
+Final proyek MK Sistem Pendukung Keputusan - UAS Praktikum
 
 ## Isi
 - `KNN_GenZ.ipynb` : notebook (KNN native, evaluasi, 5-Fold, pemilihan K, simpan model)
@@ -23,4 +23,4 @@ streamlit run app.py
 - 5-Fold CV: akurasi 77,02% (baseline 66,81%)
 
 ## Pembuat
-[Nama] - [NIM] - [Kelas]
+Intan Nur Annisa - 362458302083 - TRPL  3C
